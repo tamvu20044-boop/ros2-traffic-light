@@ -68,12 +68,33 @@ target_link_libraries(image_subscriber
   ${OpenCV_LIBS}
 )
 
+# V3 - Traffic Light Classifier
+add_executable(traffic_light_classifier_node
+  src/traffic_light_classifier_node.cpp
+  src/traffic_light_classifier.cpp
+)
+
+# Khai bao duong dan header
+target_include_directories(traffic_light_classifier_node PRIVATE
+  include
+  ${OpenCV_INCLUDE_DIRS}
+)
+
+# Lien ket thu vien
+target_link_libraries(traffic_light_classifier_node
+  rclcpp::rclcpp
+  ${sensor_msgs_TARGETS}
+  ${std_msgs_TARGETS}
+  cv_bridge::cv_bridge
+  ${OpenCV_LIBS}
+)
 # Cai dat chuong trinh
 install(TARGETS
   traffic_light_publisher
   traffic_light_subscriber
   image_publisher
   image_subscriber
+  traffic_light_classifier_node
   DESTINATION lib/${PROJECT_NAME}
 )
 
