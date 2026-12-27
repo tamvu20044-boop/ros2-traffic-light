@@ -95,7 +95,8 @@ flowchart TD
 - Nhận diện được bốn trạng thái: RED, YELLOW, GREEN và UNKNOWN trên ảnh mô phỏng.
 - Module còn sử dụng ROI và ngưỡng HSV cố định, chưa kiểm thử trên ảnh thực tế, chưa tích hợp YOLOX vào phần xử lí.
 ## 7. Kế hoạch tuần tiếp theo
-- Tìm hiểu thêm về ROS 2: Parameter, Launch File, QoS, TF2, rosbag2 và RViz2.
-- Đọc code Traffic Light Recognition trong Autoware, tập trung vào Detector, Selector và Classifier.
-- Phân tích luồng dữ liệu, đầu vào và đầu ra của từng thành phần.
-- Kiểm thử module tự viết trên ảnh thực tế và dùng YOLOX để xử lí.
+- Tìm hiểu thêm về ROS 2: Parameter, Launch File, QoS, TF2, rosbag2 và RViz2, ros path???
+- Vẽ hình bằng các ros node như hình anh Nam gửi chứ không vẽ bằng md.
+- Đọc code Traffic Light Recognition trong Autoware, tập trung vào 4 node Decompressor(xem coi có trong autoware không), Detector, Selector và Classifier.
+- Dựng lại flow 4 node trên 1 luồng, auto làm như nào bên ra làm i như thế, đầu vào cho cả 2 khối (như hình anh Nam gửi - bản 2025)), đầu ra là traffic signal.
+- Nhờ anh Nam gửi cho các hình đầu vào, tự xem thử coi có những input gì rồi nhờ các anh Nam tìm rồi gửi cho.
